@@ -31,4 +31,4 @@ cmake -B build-rel -DCMAKE_BUILD_TYPE=Release && cmake --build build-rel
 ./build-rel/bench_order_book
 ./build-rel/arena
 python3 scripts/plot_results.py
-'''
+```

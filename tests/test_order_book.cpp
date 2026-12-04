@@ -34,6 +34,12 @@ int main() {
     assert(book.best_ask() == 102);
     assert(book.order_count() == 2);
 
+    trades = book.add_order({.id = 6, .price = 99, .quantity = 7, .side = Side::Sell});
+    assert(trades.size() == 1);
+    assert(trades[0].buy_order_id == 1 && trades[0].sell_order_id == 6 && trades[0].price == 99 && trades[0].quantity == 4);
+    assert(!book.best_bid().has_value());
+    assert(book.best_ask() == 99);
+    assert(book.order_count() == 2);
     std::cout << "All tests passed!\n";
     return 0;
 }
