@@ -10,3 +10,6 @@ target_compile_options(lob PRIVATE -Wall -Wextra -Wpedantic)
 
 add_executable(test_order_book tests/test_order_book.cpp)
 target_link_libraries(test_order_book PRIVATE lob)
+
+add_executable(bench_order_book bench/bench_order_book.cpp)
+target_link_libraries(bench_order_book PRIVATE lob)
